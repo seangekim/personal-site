@@ -7,6 +7,12 @@ import Layout from '../components/layouts/article'
 import { BioSection, BioTitle } from '../components/bio'
 import { IoLogoTwitter, IoLogoInstagram, IoLogoGithub, IoLogoLinkedin, IoSend, IoLogoGoogle } from 'react-icons/io5'
 
+const linkStyle = {
+  color: 'purple.300',
+  textDecoration: 'underline',
+  textUnderlineOffset: '3px',
+  _hover: { color: 'purple.200' }
+}
 
 const Page = () => {
 
@@ -54,23 +60,23 @@ const Page = () => {
             <br></br>
                         
             <Paragraph>
-            Most recently, I worked on Vanta's{" "}
-              <a
+              Most recently, I worked on Vanta's{" "}
+              <Link
                 href="https://help.vanta.com/en/articles/12976744-adaptive-scoping-creating-and-configuring-business-units-and-segments"
-                target="_blank"
-                rel="noopener noreferrer"
+                isExternal
+                {...linkStyle}
               >
                 Scoping and Segmentation platform
-              </a>         
-            , building tagging systems to enable enterprise compliance. 
-            Prior to that, I was at The Trade Desk, working on their{" "}
-              <a
+              </Link>
+              , building tagging systems to enable enterprise compliance.
+              Prior to that, I was at The Trade Desk, working on its{" "}
+              <Link
                 href="https://www.thetradedesk.com/our-demand-side-platform"
-                target="_blank"
-                rel="noopener noreferrer"
+                isExternal
+                {...linkStyle}
               >
                 real-time bidding system
-              </a>
+              </Link>
               .
             </Paragraph>
             <br></br>
