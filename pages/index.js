@@ -44,13 +44,21 @@ const Page = () => {
             <Heading as="h3" variant="section-title">
                 Work
             </Heading>
-            <Paragraph>Hello I'm Sean! I'm a current engineer based in NYC. 
+            <Paragraph>Hello I'm Sean! I'm a software engineer based in NYC. 
             </Paragraph>
             <br></br>
+                        
             <Paragraph>
-            I hold an M.S. in Computer Science alongside a B.S. in Computer Science and Business Administration from the University of Southern California. My experience spans from data engineering and full-stack development to machine learning and HCI research.
+            I hold an M.S. in Computer Science alongside a B.S. in Computer Science and Business Administration from the University of Southern California.
             </Paragraph>
             <br></br>
+                        
+            <Paragraph>
+            I've been fortunate enough to work at some great places with fantastic people. Most recently, I worked on Vanta's Scoping and Segmentation platform, 
+            building tagging systems to enable enterprise compliance. Prior to that, I was on The Trade Desk's Performance Automation team, working on their real-time bidding system.
+            </Paragraph>
+            <br></br>
+                
             <Paragraph>
             When not designing, developing or breaking something(s), you might find me reading in my hammock, working on my tennis game, or snowboarding. 
             </Paragraph>
