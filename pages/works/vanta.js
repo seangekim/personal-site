@@ -14,12 +14,11 @@ const Work = () =>{
                 </Title>
         
                 <ul>
-                    <li>Engineer on the Scope & Segmentation team. </li>
+                    <li>Worked on Scoping and Segmentation, building adaptive tagging systems for enterprise compliance.</li>
+                    <li>Built an event-driven trigger system that queues compliance test runs when resources change scope, reducing test status pipelines from hours to minutes.</li>
+                    <li>Shipped control scoping, a product feature enabling enterprises to apply compliance controls to relevant segments, across backend logic, permissions wiring, UI revamp, feature flagged rollout, and E2E testing.</li>
+                    <li>Developed a rule builder for integration scoping, allowing users to create rules to scope out resources by attribute.</li>
                 </ul>
-
-
-                
-                
                 
                 <List ml={4} my={4}>
                     <ListItem>  
