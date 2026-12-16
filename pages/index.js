@@ -68,7 +68,7 @@ const Page = () => {
                 Scoping and Segmentation platform
               </Link>
               , building tagging systems to enable enterprise compliance.
-              Prior to that, I was at The Trade Desk, working on its{" "}
+              Prior to that, I was at The Trade Desk, working on their{" "}
               <Link
                 href="https://www.thetradedesk.com/our-demand-side-platform"
                 isExternal
