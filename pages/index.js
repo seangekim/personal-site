@@ -9,9 +9,8 @@ import { IoLogoTwitter, IoLogoInstagram, IoLogoGithub, IoLogoLinkedin, IoSend, I
 
 const linkStyle = {
   color: 'purple.300',
-  textDecoration: 'underline',
-  textUnderlineOffset: '3px',
-  _hover: { color: 'purple.200' }
+  textDecoration: 'none',
+  _hover: { color: 'purple.200', textDecoration: 'underline' }
 }
 
 const Page = () => {
