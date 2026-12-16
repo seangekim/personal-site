@@ -54,11 +54,27 @@ const Page = () => {
             <br></br>
                         
             <Paragraph>
-            Most recently, I worked on Vanta's Scoping and Segmentation platform, building tagging systems to enable enterprise compliance. 
-            Prior to that, I was on The Trade Desk's Performance Automation team, working on their real-time bidding system.
+            Most recently, I worked on Vanta's{" "}
+              <a
+                href="https://help.vanta.com/en/articles/12976744-adaptive-scoping-creating-and-configuring-business-units-and-segments"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Scoping and Segmentation platform
+              </a>         
+            , building tagging systems to enable enterprise compliance. 
+            Prior to that, I was at The Trade Desk, working on their{" "}
+              <a
+                href="https://www.thetradedesk.com/our-demand-side-platform"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                real-time bidding system
+              </a>
+              .
             </Paragraph>
             <br></br>
-                
+
             <Paragraph>
             When not designing, developing or breaking something(s), you might find me reading in my hammock, working on my tennis game, or snowboarding. 
             </Paragraph>
