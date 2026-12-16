@@ -54,8 +54,8 @@ const Page = () => {
             <br></br>
                         
             <Paragraph>
-            I've been fortunate enough to work at some great places with fantastic people. Most recently, I worked on Vanta's Scoping and Segmentation platform, 
-            building tagging systems to enable enterprise compliance. Prior to that, I was on The Trade Desk's Performance Automation team, working on their real-time bidding system.
+            Most recently, I worked on Vanta's Scoping and Segmentation platform, building tagging systems to enable enterprise compliance. 
+            Prior to that, I was on The Trade Desk's Performance Automation team, working on their real-time bidding system.
             </Paragraph>
             <br></br>
                 
