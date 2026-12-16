@@ -44,7 +44,7 @@ const Page = () => {
             <Heading as="h3" variant="section-title">
                 Work
             </Heading>
-            <Paragraph>Hello I'm Sean! I'm a current engineer at Vanta based in NYC, working on their Scope & Segmentation team. 
+            <Paragraph>Hello I'm Sean! I'm a current engineer based in NYC. 
             </Paragraph>
             <br></br>
             <Paragraph>
