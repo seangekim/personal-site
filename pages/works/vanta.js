@@ -10,7 +10,7 @@ const Work = () =>{
         <Layout title="Vanta">
             <Container>
                 <Title>
-                    Vanta <Badge>2026-Present</Badge>
+                    Vanta <Badge>2026</Badge>
                 </Title>
         
                 <ul>
@@ -36,17 +36,15 @@ const Work = () =>{
                             vanta.com <ExternalLinkIcon mx="2px"/>
                         </Link>
                     </ListItem>
-                    {/* <ListItem>
+                    <ListItem>
                         <Meta>Technologies</Meta>
-                        <span>Scala, Apache Spark, Airflow, Iceberg, Databricks, AWS S3, Prometheus, Grafana.</span>
-                    </ListItem> */}
+                        <span>Typescript, GraphQL, React, Mongo, AWS, BullMQ, Datadog, Snowflake, Heap</span>
+                    </ListItem>
                     
                     
                     
-                    
-                </List>
-                {/* <WorkImage src="/images/floqast_logo.jpeg" alt="FloQast" /> */}
-                
+
+                </List>                
             </Container>
         </Layout>
     )
